@@ -32,7 +32,7 @@ I enjoy solving real-world problems through clean, maintainable code and continu
 
 Visit my portfolio website:
 
-**[kakamruldev.github.io/business_protfolio](https://kakamruldev.github.io/developer-portfolio/)**
+**[https://kakamruldev.github.io/developer-portfolio/](https://kakamruldev.github.io/developer-portfolio/)**
 
 ## Connect With Me
 
