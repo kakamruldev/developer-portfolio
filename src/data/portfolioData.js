@@ -100,8 +100,8 @@ export const portfolioData = {
   goal: 'My long-term goal is to become a highly skilled Software Engineer capable of designing, developing, and maintaining production-grade applications while contributing to innovative technology projects.',
   contact: {
     headline: "Let's connect, collaborate, and build something meaningful together!",
-    email: 'kamrulhasanemo@gmail.com',
-    github: 'https://github.com',
-    linkedin: 'https://linkedin.com',
+    email: 'kakamrul2000@gmail.com',
+    github: 'https://github.com/kakamruldev',
+    linkedin: 'https://linkedin.com/in/kakamruldev',
   },
 };

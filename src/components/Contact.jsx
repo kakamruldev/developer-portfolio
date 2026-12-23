@@ -1,6 +1,18 @@
-import { Mail, Github, Linkedin } from 'lucide-react';
+import { useState } from 'react';
+import { Mail, Github, Linkedin, Copy, Check } from 'lucide-react';
 
 export default function Contact({ contact }) {
+  const [copyStatus, setCopyStatus] = useState('');
+
+  async function copyEmail() {
+    try {
+      await navigator.clipboard.writeText(contact.email);
+      setCopyStatus('Email copied');
+    } catch {
+      setCopyStatus('Could not copy email. Please copy the address manually.');
+    }
+  }
+
   return (
     <section id="contact" className="section">
       <div className="container">
@@ -16,6 +28,14 @@ export default function Contact({ contact }) {
               <Mail size={18} />
               Email Me
             </a>
+            <button
+              type="button"
+              className="btn btn-outline copy-email-btn"
+              onClick={copyEmail}
+            >
+              {copyStatus === 'Email copied' ? <Check size={17} /> : <Copy size={17} />}
+              {copyStatus === 'Email copied' ? 'Copied' : 'Copy email'}
+            </button>
             <a
               href={contact.github}
               target="_blank"
@@ -35,6 +55,9 @@ export default function Contact({ contact }) {
               LinkedIn
             </a>
           </div>
+          <span className="copy-email-status" role="status" aria-live="polite">
+            {copyStatus}
+          </span>
         </div>
       </div>
     </section>
