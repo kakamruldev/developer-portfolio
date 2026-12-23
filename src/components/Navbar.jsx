@@ -19,6 +19,10 @@ export default function Navbar({ name, theme, onThemeToggle }) {
             <li><a href="#contact" onClick={() => setMenuOpen(false)}>Contact</a></li>
           </ul>
         </nav>
+        <a href="#contact" className="nav-contact">
+          Let&apos;s talk
+          <ArrowUpRight size={15} />
+        </a>
         <button
           type="button"
           className="theme-toggle"
@@ -28,10 +32,6 @@ export default function Navbar({ name, theme, onThemeToggle }) {
         >
           {theme === 'light' ? <Moon size={18} /> : <Sun size={18} />}
         </button>
-        <a href="#contact" className="nav-contact">
-          Let&apos;s talk
-          <ArrowUpRight size={15} />
-        </a>
         <button
           type="button"
           className="menu-toggle"

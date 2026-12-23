@@ -5,10 +5,29 @@ export const portfolioData = {
     'Specializing in Flutter mobile application development, backend engineering, and full-stack development.',
   heroSummary:
     'I build scalable, reliable, and user-focused applications with clean architecture and real-world functionality.',
+  aboutSummary:
+    'I combine professional Flutter experience with practical backend and full-stack development to build reliable, user-focused applications.',
   about: [
-    "I'm Kamrul Hasan Emo, a Software Developer specializing in Flutter mobile application development, backend engineering, and full-stack development. I am passionate about building scalable, reliable, and user-focused applications while continuously exploring modern technologies and software engineering practices.",
-    'I have professional experience as a Flutter Developer at Softvence Delta (Betopia Group), where I work on mobile application development, API integration, state management, and application architecture. I focus on writing maintainable code, handling errors effectively, and developing applications with real-world functionality.',
-    'Alongside mobile development, I have practical experience in backend development using Node.js, Express.js, TypeScript, PostgreSQL, MongoDB, and MySQL. I work with REST APIs, JWT authentication, database design, role-based access control, and server-side application logic.',
+    {
+      title: 'Flutter & mobile development',
+      description:
+        'Professional Flutter experience with mobile app architecture, API integration, and state management.',
+    },
+    {
+      title: 'Backend & APIs',
+      description:
+        'Practical experience with Node.js, Express, TypeScript, REST APIs, JWT, role-based access, and SQL or NoSQL databases.',
+    },
+    {
+      title: 'Reliable engineering',
+      description:
+        'A focus on clean architecture, maintainable code, effective error handling, and production-ready functionality.',
+    },
+    {
+      title: 'Full-stack development',
+      description:
+        'Building responsive React and Next.js interfaces that work with dependable backend services.',
+    },
   ],
   services: [
     {
@@ -71,12 +90,6 @@ export const portfolioData = {
       company: 'Arc Annotation',
       description:
         'Contributing to AI data annotation and data quality workflows.',
-    },
-    {
-      role: 'Web Development Instructor',
-      company: 'SoftTech-IT Institute',
-      description:
-        'Teaching web development fundamentals, HTML, CSS, JavaScript, Git, GitHub, and introductory MERN stack concepts.',
     },
     {
       role: 'Industrial Training',

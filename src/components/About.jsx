@@ -1,4 +1,4 @@
-export default function About({ paragraphs }) {
+export default function About({ summary, points }) {
   return (
     <section id="about" className="section section-alt">
       <div className="container">
@@ -6,13 +6,15 @@ export default function About({ paragraphs }) {
           <span className="section-label">About Me</span>
           <h2 className="section-title">Who I Am</h2>
         </div>
-        <div className="about-grid">
-          {paragraphs.map((text, index) => (
-            <p key={index} className="about-text">
-              {text}
-            </p>
+        <p className="about-summary">{summary}</p>
+        <ul className="about-points">
+          {points.map((point) => (
+            <li key={point.title} className="about-point">
+              <strong className="about-point-title">{point.title}:</strong>{' '}
+              {point.description}
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </section>
   );
