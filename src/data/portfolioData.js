@@ -16,21 +16,21 @@ export const portfolioData = {
       title: 'Mobile App Development',
       description:
         'Cross-platform Flutter & Dart applications with clean MVVM architecture, Riverpod/Provider state management, Dio API integration, and Firebase.',
-      image: '/images/app/Food_Delivery_Moble_App.png',
+      image: `${import.meta.env.BASE_URL}images/app/Food_Delivery_Moble_App.png`,
     },
     {
       id: 'backend',
       title: 'Backend Engineering',
       description:
         'Scalable REST APIs and server-side logic using Node.js, Express.js, and TypeScript with JWT authentication, RBAC, and PostgreSQL, MongoDB, or MySQL.',
-      image: '/images/web/mern developer.png',
+      image: `${import.meta.env.BASE_URL}images/web/mern developer.png`,
     },
     {
       id: 'fullstack',
       title: 'Full-Stack Web Development',
       description:
         'Modern, responsive web applications built with React, Next.js, JavaScript, and TypeScript, connecting clean user interfaces to reliable backends.',
-      image: '/images/web/full stack developer.png',
+      image: `${import.meta.env.BASE_URL}images/web/full stack developer.png`,
     },
   ],
   skills: [
